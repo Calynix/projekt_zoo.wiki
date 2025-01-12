@@ -13,7 +13,18 @@ A simple design of a Zoo website made into reality. The whole thing is based on 
 - Catherine: Some big issues with Git, access token was not working, and Git profile did not load. Was mainly struggling with accessing the files again. Big problems with staged files that were not supposed to be in that project. 
 
 ### 06.12.24
-- Catherine: Git problem finally resolved. Was able to push most of my files.
+- Catherine: Git problem finally resolved. Was able to push most of my set-up files. I was playing around with different types of menu types. A full-fledged menu seems a bit too complicated.
+
+### 12.01.25
+- Catherine:
+-- added Header
+-- added Footer
+-- added Ticket page + json data
+-- added Animal page + json data
+-- updated Homepage 
+-- moved dropdown + upgraded it
+
+
 
 
 
