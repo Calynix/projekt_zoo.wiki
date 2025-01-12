@@ -16,13 +16,13 @@ A simple design of a Zoo website made into reality. The whole thing is based on 
 - Catherine: Git problem finally resolved. Was able to push most of my set-up files. I was playing around with different types of menu types. A full-fledged menu seems a bit too complicated.
 
 ### 12.01.25
-- Catherine:
--- added Header
--- added Footer
--- added Ticket page + json data
--- added Animal page + json data
--- updated Homepage 
--- moved dropdown + upgraded it
+Catherine:
+- added Header
+- added Footer
+- added Ticket page + json data
+- added Animal page + json data
+- updated Homepage 
+- moved dropdown + upgraded it
 
 
 
