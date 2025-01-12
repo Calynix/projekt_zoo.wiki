@@ -23,6 +23,7 @@ Catherine:
 - added Animal page + json data
 - updated Homepage 
 - moved dropdown + upgraded it
+Originally, it was planned to move all the CSS styling into separate files as well, but I ran out of time.
 
 
 
